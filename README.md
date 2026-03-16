@@ -1,0 +1,1 @@
+versão atualizada do codigo onde a atumação entra em contato com o bot e coleta as informações necessarias
