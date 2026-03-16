@@ -1,0 +1,31 @@
+2026/03/16-14:01:05.954 c38 Reusing MANIFEST C:\Users\chechas\Documents\chatbot_v2\sessao_whatsapp\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/16-14:01:05.955 c38 Recovering log #241
+2026/03/16-14:01:05.987 c38 Reusing old log C:\Users\chechas\Documents\chatbot_v2\sessao_whatsapp\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000241.log 
+2026/03/16-14:01:19.406 6718 Level-0 table #254: started
+2026/03/16-14:01:19.450 6718 Level-0 table #254: 1058471 bytes OK
+2026/03/16-14:01:19.457 6718 Delete type=0 #241
+2026/03/16-14:01:19.612 6718 Compacting 1@1 + 9@2 files
+2026/03/16-14:01:19.706 6718 Generated table #255@1: 70667 keys, 2255956 bytes
+2026/03/16-14:01:19.778 6718 Generated table #256@1: 31268 keys, 2198708 bytes
+2026/03/16-14:01:19.835 6718 Generated table #257@1: 2201 keys, 2149402 bytes
+2026/03/16-14:01:19.888 6718 Generated table #258@1: 3541 keys, 2159455 bytes
+2026/03/16-14:01:19.932 6718 Generated table #259@1: 3131 keys, 2156544 bytes
+2026/03/16-14:01:20.011 6718 Generated table #260@1: 24253 keys, 2220864 bytes
+2026/03/16-14:01:20.101 6718 Generated table #261@1: 40407 keys, 2245086 bytes
+2026/03/16-14:01:20.202 6718 Generated table #262@1: 46030 keys, 2190108 bytes
+2026/03/16-14:01:20.315 6718 Generated table #263@1: 88042 keys, 2082819 bytes
+2026/03/16-14:01:20.315 6718 Compacted 1@1 + 9@2 files => 19658942 bytes
+2026/03/16-14:01:20.319 6718 compacted to: files[ 0 0 9 0 0 0 0 ]
+2026/03/16-14:02:01.838 6120 Level-0 table #265: started
+2026/03/16-14:02:01.987 6120 Level-0 table #265: 1120173 bytes OK
+2026/03/16-14:02:01.995 6120 Delete type=2 #243
+2026/03/16-14:02:01.995 6120 Delete type=2 #244
+2026/03/16-14:02:01.995 6120 Delete type=2 #245
+2026/03/16-14:02:01.995 6120 Delete type=2 #246
+2026/03/16-14:02:01.995 6120 Delete type=2 #247
+2026/03/16-14:02:01.995 6120 Delete type=2 #248
+2026/03/16-14:02:01.995 6120 Delete type=2 #249
+2026/03/16-14:02:01.996 6120 Delete type=2 #250
+2026/03/16-14:02:01.996 6120 Delete type=2 #251
+2026/03/16-14:02:01.996 6120 Delete type=0 #253
+2026/03/16-14:02:01.996 6120 Delete type=2 #254
