@@ -1,3 +1,2 @@
-2026/03/16-14:01:04.156 3a40 Reusing MANIFEST C:\Users\chechas\Documents\chatbot_v2\sessao_whatsapp\Default\Local Storage\leveldb/MANIFEST-000001
-2026/03/16-14:01:05.957 3a40 Recovering log #4
-2026/03/16-14:01:05.971 3a40 Reusing old log C:\Users\chechas\Documents\chatbot_v2\sessao_whatsapp\Default\Local Storage\leveldb/000004.log 
+2026/03/18-14:32:45.156 30f8 Creating DB C:\Users\claudio.santana\OneDrive\Documentos\chatbot_v2\sessao_whatsapp\Default\Local Storage\leveldb since it was missing.
+2026/03/18-14:32:45.218 30f8 Reusing MANIFEST C:\Users\claudio.santana\OneDrive\Documentos\chatbot_v2\sessao_whatsapp\Default\Local Storage\leveldb/MANIFEST-000001

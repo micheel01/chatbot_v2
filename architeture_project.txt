@@ -1,0 +1,19 @@
+chatbot_v2/
+│
+├── app/
+│   ├── main.py            # automação (pandas / playwright / python-dotenv / openpyxl / Playwright)
+│   └── services/          # serviço de verificações para não fazer a mesma atividade 2x
+│
+├── data/
+│   └── clientes.xlsx      # planilha Excel
+│
+├── sessao_whatsapp/       # API do Whatsapp
+│
+├── .venv/                 # Ambiente Virtual Python
+│
+├── architeture_project.txt
+├── requirements.txt
+├── README.md
+├── .gitignore
+├── .env
+└── .env.example
